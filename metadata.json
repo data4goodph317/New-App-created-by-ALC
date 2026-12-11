@@ -1,0 +1,6 @@
+{
+  "name": "The Philippines in the CPI 2025",
+  "description": "Editorial analysis and interactive Asian benchmark of the Philippines' 2025 Corruption Perceptions Index score, featuring Manila documentary photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

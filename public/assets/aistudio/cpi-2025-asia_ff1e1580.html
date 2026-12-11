@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Philippines in the Corruption Perceptions Index 2025</title>
+<meta name="claude:search" content="A one-page analysis of the Philippines’ score of 32 in Transparency International’s Corruption Perceptions Index 2025, with a sortable, filterable table of 49 Asian countries and territories. It shows scores, global ranks and subregions, with the Philippines row highlighted. Also known as the CPI 2025 Asia ranking.">
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--line:#e3e3e3;--chip:#f2f4f7;--acc:#0b5cab;--bar:#e9edf2}
+@media(prefers-color-scheme:dark){:root{--bg:#14171a;--fg:#ececec;--mut:#9aa3ab;--line:#2b3035;--chip:#222830;--acc:#6fb1f2;--bar:#262c33}}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:980px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:1.7rem;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 16px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 16px}
+.stat{background:var(--chip);border-radius:10px;padding:10px 14px;min-width:120px}
+.stat b{display:block;font-size:1.3rem}.stat span{color:var(--mut);font-size:.82rem}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--fg);border-radius:999px;padding:6px 12px;font-size:.88rem;cursor:pointer}
+.chip.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+input{flex:1;min-width:160px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font-size:.95rem}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);font-size:.93rem}
+th{cursor:pointer;user-select:none;background:var(--chip);white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums}th.n{text-align:right}
+.barc{width:34%}.bar{height:10px;background:var(--bar);border-radius:5px;overflow:hidden}
+.bar i{display:block;height:100%}
+.reg{color:var(--mut);font-size:.85rem}
+.ana{background:var(--chip);border-radius:10px;padding:4px 18px 8px;margin:0 0 20px}.ana h2{font-size:1.1rem;margin:12px 0 4px}.ana li{margin-bottom:8px}
+tr.ph td{background:rgba(11,92,171,.14);font-weight:600}
+.notes{color:var(--mut);font-size:.85rem;margin-top:18px}.notes li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<main>
+<h1>The Philippines in the Corruption Perceptions Index 2025</h1>
+<p class="sub">A score of 32 out of 100, ranked 120th of 182, and where that leaves the country among its Asian peers. Scale: 0 (highly corrupt) to 100 (very clean). Source: Transparency International, CPI 2025 (published 10 February 2026).</p>
+<section class="ana">
+<h2>Analysis</h2>
+<ul>
+<li><b>Worst ranking on record.</b> The Philippines scored 32 and ranked 120th, tied with Angola, El Salvador and Togo. In the previous index it scored 33 and ranked 114th, so it fell six places and one point.</li>
+<li><b>Below the world and regional averages.</b> The global average is 42 and the Asia Pacific average is 45, so the Philippines sits 10 and 13 points below them.</li>
+<li><b>Lower-middle among Asian countries.</b> Of the 49 countries and territories listed here, 30 score higher, so the Philippines is 31st. Among the 11 Southeast Asian countries it is 9th; only Cambodia (20) and Myanmar (16) score lower.</li>
+<li><b>Close to its ASEAN neighbours, far from the leaders.</b> Thailand is at 33, Indonesia and Laos at 34, Vietnam at 41, Malaysia at 52 and Singapore at 84. The gap to Malaysia is 20 points and to Singapore 52 points.</li>
+<li><b>Context reported in the press.</b> BusinessWorld links the drop to a corruption scandal that slowed economic growth and weighed on investor and consumer confidence. The CPI itself only measures perceptions of public sector corruption among experts and business people; it does not prove or measure individual cases.</li>
+</ul>
+</section>
+<div class="stats" id="stats"></div>
+<div class="ctl" id="chips"></div>
+<div class="ctl"><input id="q" type="search" placeholder="Search a country…" aria-label="Search a country"></div>
+<div class="wrap"><table>
+<thead><tr>
+<th data-k="asia" class="n">Asia rank</th>
+<th data-k="name">Country / territory</th>
+<th data-k="reg">Subregion</th>
+<th data-k="score" class="n">Score</th>
+<th class="barc">&nbsp;</th>
+<th data-k="rank" class="n">Global rank</th>
+</tr></thead>
+<tbody id="tb"></tbody>
+</table></div>
+<ul class="notes">
+<li>The Philippines row is highlighted. Global rank is out of 182 countries and territories; tied scores share a rank. “Asia rank” is computed from the scores below, with ties shared.</li>
+<li>Geographic Asia is used here, so West Asia (Middle East), the Caucasus, Central Asia and Cyprus are included. Transparency International groups them in other regions (Middle East &amp; North Africa, Eastern Europe &amp; Central Asia, Western Europe &amp; EU). Russia and Egypt are transcontinental and are not listed.</li>
+<li>Hong Kong and Taiwan are scored separately by the CPI. The State of Palestine is not included in the 2025 CPI because it was rated by fewer than the three required sources. Macau is not scored.</li>
+<li>Scores are not directly comparable year to year without checking the statistical margin of error shown on the Transparency International country pages.</li>
+</ul>
+</main>
+<script>
+var D=[
+["Hong Kong","East Asia",76,12],["Japan","East Asia",71,18],["Taiwan","East Asia",68,24],["South Korea","East Asia",63,31],["China","East Asia",43,76],["Mongolia","East Asia",31,124],["North Korea","East Asia",15,172],
+["Singapore","Southeast Asia",84,3],["Brunei","Southeast Asia",63,31],["Malaysia","Southeast Asia",52,54],["Timor-Leste","Southeast Asia",44,73],["Vietnam","Southeast Asia",41,81],["Indonesia","Southeast Asia",34,109],["Laos","Southeast Asia",34,109],["Thailand","Southeast Asia",33,116],["Philippines","Southeast Asia",32,120],["Cambodia","Southeast Asia",20,163],["Myanmar","Southeast Asia",16,169],
+["Bhutan","South Asia",71,18],["India","South Asia",39,91],["Maldives","South Asia",39,91],["Sri Lanka","South Asia",35,107],["Nepal","South Asia",34,109],["Pakistan","South Asia",28,136],["Bangladesh","South Asia",24,150],["Afghanistan","South Asia",16,169],
+["Kazakhstan","Central Asia",38,96],["Uzbekistan","Central Asia",31,124],["Kyrgyzstan","Central Asia",26,142],["Tajikistan","Central Asia",19,166],["Turkmenistan","Central Asia",17,167],
+["United Arab Emirates","West Asia",69,21],["Israel","West Asia",62,35],["Qatar","West Asia",58,41],["Saudi Arabia","West Asia",57,45],["Cyprus","West Asia",55,49],["Oman","West Asia",52,54],["Bahrain","West Asia",50,56],["Georgia","West Asia",50,56],["Jordan","West Asia",50,56],["Armenia","West Asia",46,65],["Kuwait","West Asia",46,65],["Türkiye","West Asia",31,124],["Azerbaijan","West Asia",30,130],["Iraq","West Asia",28,136],["Iran","West Asia",23,153],["Lebanon","West Asia",23,153],["Syria","West Asia",15,172],["Yemen","West Asia",13,177]
+].map(function(r){return{name:r[0],reg:r[1],score:r[2],rank:r[3]}});
+D.sort(function(a,b){return b.score-a.score});
+D.forEach(function(d){d.asia=1+D.filter(function(x){return x.score>d.score}).length});
+var regs=["All","East Asia","Southeast Asia","South Asia","Central Asia","West Asia"];
+var st={reg:"All",q:"",k:"score",dir:-1};
+function col(s){return s>=70?"#1a8a5a":s>=50?"#7aaa3a":s>=30?"#e0a030":"#cf4a3a"}
+function render(){
+  var rows=D.filter(function(d){return(st.reg=="All"||d.reg==st.reg)&&d.name.toLowerCase().indexOf(st.q)>-1});
+  rows.sort(function(a,b){var x=a[st.k],y=b[st.k];
+    if(typeof x=="string")return st.dir*x.localeCompare(y);
+    return st.dir*(x-y)||a.name.localeCompare(b.name)});
+  document.getElementById("tb").innerHTML=rows.map(function(d){
+    return "<tr"+(d.name=="Philippines"?" class='ph'":"")+"><td class='n'>"+d.asia+"</td><td>"+d.name+"</td><td class='reg'>"+d.reg+"</td><td class='n'><b>"+d.score+"</b></td><td><div class='bar'><i style='width:"+d.score+"%;background:"+col(d.score)+"'></i></div></td><td class='n'>"+d.rank+"</td></tr>"}).join("");
+  var avg=rows.length?(rows.reduce(function(s,d){return s+d.score},0)/rows.length).toFixed(1):"–";
+  document.getElementById("stats").innerHTML=
+    "<div class='stat'><b>"+rows.length+"</b><span>countries / territories shown</span></div>"+
+    "<div class='stat'><b>"+avg+"</b><span>simple average of those shown</span></div>"+
+    (rows.length?"<div class='stat'><b>"+Math.max.apply(null,rows.map(function(d){return d.score}))+"</b><span>highest score</span></div><div class='stat'><b>"+Math.min.apply(null,rows.map(function(d){return d.score}))+"</b><span>lowest score</span></div>":"");
+  document.querySelectorAll("#chips .chip").forEach(function(c){c.classList.toggle("on",c.textContent==st.reg)});
+}
+var ch=document.getElementById("chips");
+regs.forEach(function(r){var b=document.createElement("button");b.className="chip";b.textContent=r;b.onclick=function(){st.reg=r;render()};ch.appendChild(b)});
+document.getElementById("q").oninput=function(e){st.q=e.target.value.toLowerCase().trim();render()};
+document.querySelectorAll("th[data-k]").forEach(function(th){th.onclick=function(){
+  var k=th.dataset.k;
+  if(st.k==k)st.dir=-st.dir;else{st.k=k;st.dir=(k=="name"||k=="reg"||k=="asia"||k=="rank")?1:-1}
+  render()}});
+render();
+</script>
+</body>
+</html>
